@@ -143,7 +143,7 @@ export const siteConfig = {
       {
         value: "USD 120k",
         label: "Stellar Community Fund award",
-        detail: "Build award (SCF #41) for SORDEC, our Soroban WebAssembly decompiler.",
+        detail: "Build award (SCF #41) for SORDEC, our Soroban WebAssembly decompiler. All milestones delivered.",
       },
       {
         value: "Delivered",
@@ -175,8 +175,8 @@ export const siteConfig = {
         name: "Stellar Development Foundation",
         context: "Stellar Community Fund #41 · Build Award",
         statement:
-          "SORDEC, a decompiler that turns Soroban WebAssembly smart contracts back into readable source for audits and reviews. USD 120k award; first milestones delivered in 2026.",
-        marker: "Funded, in progress",
+          "SORDEC, a decompiler that turns Soroban WebAssembly smart contracts back into readable source for audits and reviews. USD 120k award; all milestones delivered in 2026.",
+        marker: "Delivered",
       },
       {
         name: "Hyperledger Solang",
@@ -271,7 +271,7 @@ export const siteConfig = {
       {
         name: "SORDEC",
         category: "Smart-contract decompiler",
-        status: "In development",
+        status: "Delivered",
         description:
           "A decompiler for Soroban smart contracts on Stellar. It turns deployed WebAssembly back into readable code so auditors and developers can review contracts whose source is not published. Funded by a Stellar Community Fund build award.",
         tags: ["WebAssembly", "Decompilation", "Soroban", "Security review"],
