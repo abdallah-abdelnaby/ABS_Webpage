@@ -1,6 +1,6 @@
 "use client";
 
-import { Blocks, BrainCircuit, Braces, Code2, Compass, Cpu } from "lucide-react";
+import { BrainCircuit, Braces, Code2, Compass } from "lucide-react";
 import { motion } from "framer-motion";
 
 import type { Service, ServiceIcon, SiteConfig } from "@/config/site";
@@ -11,8 +11,6 @@ const iconMap: Record<ServiceIcon, typeof Code2> = {
   code: Code2,
   ai: BrainCircuit,
   compiler: Braces,
-  blockchain: Blocks,
-  hpc: Cpu,
   consulting: Compass,
 };
 
@@ -20,7 +18,7 @@ type ServicesGridProps = {
   services: SiteConfig["services"];
 };
 
-function ServiceCard({ service, index }: { service: Service; index: number }) {
+function ServiceCard({ service }: { service: Service }) {
   const Icon = iconMap[service.icon];
 
   return (
@@ -31,20 +29,12 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
     >
       <div className="absolute inset-0 rounded-[32px] bg-[linear-gradient(145deg,rgba(77,134,255,0.18),transparent_34%,transparent_100%)] opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
       <div className="relative flex h-full flex-col">
-        <div className="flex items-start justify-between gap-4">
-          <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.08] text-accent-300 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
-            <Icon className="h-6 w-6" aria-hidden="true" />
-          </div>
-          <span className="eyebrow text-white">0{index + 1}</span>
+        <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.08] text-accent-300 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+          <Icon className="h-6 w-6" aria-hidden="true" />
         </div>
 
-        <h3 className="mt-8 text-xl font-semibold tracking-[-0.03em] text-white">{service.title}</h3>
-        <p className="mt-3 text-base leading-7 text-white">{service.description}</p>
-
-        <div className="mt-6 border-t border-white/10 pt-5">
-          <p className="eyebrow text-white">Business impact</p>
-          <p className="mt-3 text-sm leading-6 text-white">{service.impact}</p>
-        </div>
+        <h3 className="mt-6 text-xl font-semibold tracking-[-0.03em] text-white">{service.title}</h3>
+        <p className="mt-3 text-base leading-7 text-white/80">{service.description}</p>
       </div>
     </motion.article>
   );
@@ -74,11 +64,11 @@ export function ServicesGrid({ services }: ServicesGridProps) {
           </div>
         </div>
 
-        <StaggerWrap className="grid gap-5 md:grid-cols-2 xl:grid-cols-3" staggerChildren={0.08}>
-          {services.items.map((service, index) => (
+        <StaggerWrap className="grid gap-5 md:grid-cols-2 xl:grid-cols-4" staggerChildren={0.08}>
+          {services.items.map((service) => (
             <StaggerItem key={service.id}>
               <div id={service.id} className="h-full scroll-mt-28 md:scroll-mt-32">
-                <ServiceCard service={service} index={index} />
+                <ServiceCard service={service} />
               </div>
             </StaggerItem>
           ))}

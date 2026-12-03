@@ -22,7 +22,7 @@ export function SiteFooter({ brand, footer, legal, navigationLabel }: SiteFooter
       <div className="absolute inset-0 grid-dark opacity-15" />
 
       <div className="shell relative py-14 md:py-16">
-        <div className="grid gap-10 border-t border-white/10 pt-10 lg:grid-cols-[1.2fr_0.8fr_0.8fr_1fr]">
+        <div className="grid gap-10 border-t border-white/10 pt-10 lg:grid-cols-[1.3fr_0.7fr_1fr]">
           <div className="space-y-5">
             <LogoMark brand={brand} theme="dark" src="/logo-footer.png" />
             <p className="max-w-md text-sm leading-7 text-white/60">{footer.description}</p>
@@ -43,19 +43,6 @@ export function SiteFooter({ brand, footer, legal, navigationLabel }: SiteFooter
               ))}
             </ul>
           </nav>
-
-          <div className="space-y-4">
-            <p className="eyebrow text-white/55">Services</p>
-            <ul className="space-y-3 text-sm text-white/70">
-              {footer.serviceLinks.map((link) => (
-                <li key={`${link.label}-${link.href}`}>
-                  <Link href={normalizeHref(link.href)} className="transition hover:text-white">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
 
           <div className="space-y-5">
             <div>

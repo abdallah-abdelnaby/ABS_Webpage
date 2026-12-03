@@ -31,24 +31,7 @@ function MemberCard({ member }: { member: TeamMember }) {
         </div>
       </div>
 
-      <p className="mt-6 text-base leading-7 text-steel-700">{member.summary}</p>
-
-      <ul className="mt-6 space-y-2 border-t border-steel-200 pt-5 text-sm leading-6 text-steel-500">
-        {member.background.map((line) => (
-          <li key={line} className="flex gap-2">
-            <span className="mt-2.5 h-1 w-1 shrink-0 rounded-full bg-accent-500" aria-hidden="true" />
-            {line}
-          </li>
-        ))}
-      </ul>
-
-      <div className="mt-auto flex flex-wrap gap-2.5 pt-6">
-        {member.focus.map((item) => (
-          <span key={item} className="data-chip">
-            {item}
-          </span>
-        ))}
-      </div>
+      <p className="mt-5 text-base leading-7 text-steel-700">{member.summary}</p>
     </motion.article>
   );
 }
