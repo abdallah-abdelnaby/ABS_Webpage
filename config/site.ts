@@ -269,12 +269,25 @@ export const siteConfig = {
         previewLabel: "journal.absolution-gmbh.com",
       },
       {
+        name: "ArchAI",
+        category: "Manuscript OCR and document chat",
+        status: "Live demo",
+        description:
+          "A workspace for reading medieval manuscripts. Upload page images and ArchAI finds the text lines, transcribes each one and shows how far the result can be trusted. You can then ask questions about the page: answers come from its own text, with the names it mentions linked.",
+        tags: ["OCR / HTR", "Layout analysis", "Grounded chat", "Digital humanities"],
+        href: "https://archai.absolution-gmbh.com/",
+        ctaLabel: "Open the workspace",
+        previewLabel: "archai.absolution-gmbh.com",
+      },
+      {
         name: "SORDEC",
         category: "Smart-contract decompiler",
         status: "Delivered",
         description:
           "A decompiler for Soroban smart contracts on Stellar. It turns deployed WebAssembly back into readable code so auditors and developers can review contracts whose source is not published. Funded by a Stellar Community Fund build award.",
         tags: ["WebAssembly", "Decompilation", "Soroban", "Security review"],
+        href: "https://github.com/Imran-S-heikh/sordec",
+        ctaLabel: "View on GitHub",
         previewLabel: "sordec · soroban wasm → source",
       },
       {
